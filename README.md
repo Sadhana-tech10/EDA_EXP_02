@@ -538,5 +538,5 @@ print(
 ## 12. Relationship Analysis using MultiIndex and Pivot Table
 <img width="1357" height="842" alt="image" src="https://github.com/user-attachments/assets/52de01f9-e956-49ad-9422-3051c91d69ac" />
 
-**Result**
+## Result
 The Netflix dataset was successfully explored, cleaned, processed and analyzed using Pandas functions. Various data manipulation, statistical analysis, grouping, sorting and pivot table techniques were applied to identify meaningful insights about Netflix Movies and TV Shows.
